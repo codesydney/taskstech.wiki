@@ -3,5 +3,5 @@
 |:--|:--|:--|:--|:--|:--|:--|
 | Epic 1 Customer Sign up/Sign in | 100% | 100% | 100% | 100% | 100% | 100% |
 | Epic 2 Tradesperson Sign up/Sign in | 100% | 100% | 100% | 100% | 100% | 100% | 
-| Epic 3 Job Management | 100% | 100% | 100% | 100% | 100% | 100% |   
-| Epic 4 Inventory Management | 100% | 100% | 100% | 100% | 100% | 100% |   
+| Epic 3 Job Management | 100% | 70% | 100% | 100% | 100% | 70% |   
+| Epic 4 Inventory Management | 100% | 70% | 100% | 100% | 100% | 70% |   
