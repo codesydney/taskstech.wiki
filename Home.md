@@ -1,5 +1,7 @@
-Welcome to the taskstech wiki!
-
-### HOWTO
-- want to know how you could review new PR from your local repo?? go check out [Checking out pull requests locally
-](https://docs.github.com/en/github/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/checking-out-pull-requests-locally)
+# Project Status as of 24 September 2021
+| Epic | Backend | Frontend | UX | UI | Interactive Design | Beta Release Readiness |
+|:--|:--|:--|:--|:--|:--|:--|
+| Epic 1 Customer Sign up/Sign in | 100% | 100% | 100% | 100% | 100% | 100% |
+| Epic 2 Tradesperson Sign up/Sign in | 100% | 100% | 100% | 100% | 100% | 100% | 
+| Epic 3 Job Management | 100% | 100% | 100% | 100% | 100% | 100% |   
+| Epic 4 Inventory Management | 100% | 100% | 100% | 100% | 100% | 100% |   
