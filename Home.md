@@ -1,7 +1,7 @@
 # Project Status as of 24 September 2021
-| Epic | Backend | Frontend | UX | UI | Interactive Design | Beta Release Readiness |
+| Epic | Backend | Frontend | UX | UI | Beta Release Readiness |
 |:--|:--|:--|:--|:--|:--|:--|
-| Epic 1 Customer Sign up/Sign in | NA | NA | NA | NA | NA | NA |
-| Epic 2 Tradesperson Sign up/Sign in | 100% | 100% | 100% | 0% | 0% | 100% | 
-| Epic 3 Job Management | 95% | 75% | 100% | 0% | 0% | 70% |   
-| Epic 4 Inventory Management | 100% | 70% | 100% | 0% | 0% | 70% |   
+| Epic 1 Customer Sign up/Sign in | NA | NA | NA | NA | NA |
+| Epic 2 Tradesperson Sign up/Sign in | 100% | 100% | 100% | 0% | 100% | 
+| Epic 3 Job Management | 95% | 75% | 100% | 0% | 70% |   
+| Epic 4 Inventory Management | 100% | 70% | 100% | 0% | 70% |   
