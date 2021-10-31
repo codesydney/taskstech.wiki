@@ -9,10 +9,10 @@
 
 ## 1. A new user signs up. 
 _**Status: [Fail]** After clicking the sign up button, exception 400 is thrown._
-![image](https://user-images.githubusercontent.com/7553347/139569266-fe228723-dfc8-41e3-ba75-d725b8dc1c39.png)
+![image](https://user-images.githubusercontent.com/7553347/139569266-fe228723-dfc8-41e3-ba75-d725b8dc1c39.png|width=50)
 
 ## 2. Signing in to the app.  
 Username: trade@abc.com <br/>
 Password: abc <br/>
 _**Status: [Pass]** Successfully logged in._
-![image](https://user-images.githubusercontent.com/7553347/139569283-6956eaf2-82c4-4e1e-b250-58cb2a35e266.png)
+![image](https://user-images.githubusercontent.com/7553347/139569283-6956eaf2-82c4-4e1e-b250-58cb2a35e266.png|width=50)
