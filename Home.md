@@ -12,6 +12,7 @@ _**Status: [Fail]** After clicking the sign up button, exception 400 is thrown._
 <img src="https://user-images.githubusercontent.com/7553347/139569266-fe228723-dfc8-41e3-ba75-d725b8dc1c39.png" width=35% height=35%>
 
 ## 2. Signing in to the app.  
+URL: https://www.taskstech.com <br/>
 Username: trade@abc.com <br/>
 Password: abc <br/>
 _**Status: [Pass]** Successfully logged in._ <br/>
@@ -41,5 +42,11 @@ _**Status: [Pass]** Inventory addition is working as expected._ <br/>
 ## 8. Check if new inventory items are actually added.
 _**Status: [Pass]** Inventory entries are showing up when viewing all inventories and details of each entry are shown as well._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139570101-11ed002a-9505-4489-99a5-4d3cfef6c37f.png" width=35% height=35%>
+
+## 9. Check if new inventory items are actually added.
+_**Status: [Pass]** Inventory entries are showing up when viewing all inventories and details of each entry are shown as well._ <br/>
+<img src="https://user-images.githubusercontent.com/7553347/139570101-11ed002a-9505-4489-99a5-4d3cfef6c37f.png" width=35% height=35%>
+
+
 
 
