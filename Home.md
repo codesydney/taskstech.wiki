@@ -34,12 +34,12 @@ _**Status: [Fail]** It appears viewing of all customers is not showing up on the
 <img src="https://user-images.githubusercontent.com/7553347/139569795-45256746-c80f-4152-bc60-e16eaff28a14.png" width=35% height=35%>
 
 ## 7. I will start purchasing the materials for the job hence the creation of new inventory entries. 
-_**Status: [Fail]** It appears viewing of all customers is not showing up on the page._ <br/>
+_**Status: [Pass]** Inventory addition is working as expected._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139569840-2c1d00aa-e6f6-4fe8-b123-0f86fd8bfe43.png" width=35% height=35%>
 <img src="https://user-images.githubusercontent.com/7553347/139569877-c0cdc949-9f3b-471f-8ab8-502acc2608fc.png" width=35% height=35%>
 
-## 8. Check if new inventory items are added.
-_**Status: [Fail]** It appears viewing of all customers is not showing up on the page._ <br/>
+## 8. Check if new inventory items are actually added.
+_**Status: [Pass]** Inventory entries are showing up when viewing all inventories._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139569923-6efca3c8-0194-485c-9ecb-752ea593a290.png" width=35% height=35%>
 
 
