@@ -29,3 +29,6 @@ _**Status: [Conditional]** We may need to remove either the LEFT or RIGHT button
 _**Status: [Fail]** It appears creation of new customer is not showing up on the page._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139569691-6d645cd9-3928-4b1f-b931-083aa8175e60.png" width=35% height=35%>
 
+## 6. Viewing all customers. 
+_**Status: [Fail]** It appears viewing of all customers is not showing up on the page._ <br/>
+<img src="https://user-images.githubusercontent.com/7553347/139569795-45256746-c80f-4152-bc60-e16eaff28a14.png" width=35% height=35%>
