@@ -8,7 +8,7 @@
 # End-to-end Process Flow
 
 ## 1. A new user signs up. 
-_**Status: [Fail]** After clicking the sign up button, exception 400 is thrown._ <br/>
+_**Status: [Fail]** After clicking the sign up button, nothing is happening._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139569266-fe228723-dfc8-41e3-ba75-d725b8dc1c39.png" width=35% height=35%>
 
 ## 2. Signing in to the app.  
