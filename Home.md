@@ -7,6 +7,6 @@
 
 # End-to-end Process Flow
 
-## 1. New Tradie signs up 
+## 1. A new tradie attempts to do a sign up. 
 _**Status:** After clicking the sign up button, exception 400 is thrown._
 ![image](https://user-images.githubusercontent.com/7553347/139568861-14cbc274-f1c1-43cb-8037-c51f16bff9f7.png)
