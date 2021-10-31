@@ -26,11 +26,11 @@ _**Status: [Conditional]** We may need to remove either the LEFT or RIGHT button
 <img src="https://user-images.githubusercontent.com/7553347/139569522-fd679636-e47a-4bd6-a468-f61366f7fb3f.png" width=35% height=35%>
 
 ## 5. To start the process, I will create a new customer if not yet existing. 
-_**Status: [Fail]** It appears creation of new customer is not showing up on the page._ <br/>
+_**Status: [Fail]** Creation of new customer is not showing up on the page._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139569691-6d645cd9-3928-4b1f-b931-083aa8175e60.png" width=35% height=35%>
 
 ## 6. Viewing all customers. 
-_**Status: [Fail]** It appears viewing of all customers is not showing up on the page._ <br/>
+_**Status: [Fail]** Viewing of all customers is not showing up on the page._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139569795-45256746-c80f-4152-bc60-e16eaff28a14.png" width=35% height=35%>
 
 ## 7. I will start purchasing the materials for the job hence the creation of new inventory entries. 
