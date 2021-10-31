@@ -47,6 +47,11 @@ _**Status: [Pass]** Inventory entries are showing up when viewing all inventorie
 _**Status: [Pass]** Inventory entries are showing up when viewing all inventories and details of each entry are shown as well._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139570101-11ed002a-9505-4489-99a5-4d3cfef6c37f.png" width=35% height=35%>
 
+## 10. Create new job.
+_**Status: [Fail]** It looks like it is not doing anything after clicking the Create button. Also, I do not think we need to put neither the Tradesperson Id nor the Customer Id. However, it is best to have a customer name/email lookup instead at this point._ <br/>
+<img src="https://user-images.githubusercontent.com/7553347/139570559-873c8f8c-9679-43ae-acea-4f98dbfa4b38.png" width=35% height=35%>
+
+
 
 
 
