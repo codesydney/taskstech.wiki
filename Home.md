@@ -40,6 +40,6 @@ _**Status: [Pass]** Inventory addition is working as expected._ <br/>
 
 ## 8. Check if new inventory items are actually added.
 _**Status: [Pass]** Inventory entries are showing up when viewing all inventories._ <br/>
-<img src="https://user-images.githubusercontent.com/7553347/139569923-6efca3c8-0194-485c-9ecb-752ea593a290.png" width=35% height=35%>
+<img src="https://user-images.githubusercontent.com/7553347/139570101-11ed002a-9505-4489-99a5-4d3cfef6c37f.png" width=35% height=35%>
 
 
