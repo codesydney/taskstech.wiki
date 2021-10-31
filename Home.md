@@ -54,6 +54,6 @@ _**Status: [Fail]** It looks like it is not doing anything after clicking the Cr
 ## 11. View all jobs
 _**Status: [Pass]** It appears viewing all jobs is working as expected._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139570732-c6ded43f-47d8-4195-8d42-3e5191701e0c.png" width=35% height=35%>
-
+<img src="https://user-images.githubusercontent.com/7553347/139570763-93ee4248-b01e-4a52-93bd-385def148396.png" width=35% height=35%>
 
 
