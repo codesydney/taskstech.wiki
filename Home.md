@@ -52,7 +52,7 @@ _**Status: [Fail]** It looks like it is not doing anything after clicking the Cr
 <img src="https://user-images.githubusercontent.com/7553347/139570559-873c8f8c-9679-43ae-acea-4f98dbfa4b38.png" width=35% height=35%>
 
 ## 11. View all jobs
-_**Status: [Pass]** It appears viewing all jobs is working as expected including the associated work diaries._ <br/>
+_**Status: [Pass]** It appears viewing all jobs is working as expected including the associated work diaries. The filters showing COMPLETED and ACTIVE JOBS are working as well._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139570732-c6ded43f-47d8-4195-8d42-3e5191701e0c.png" width=35% height=35%>
 <img src="https://user-images.githubusercontent.com/7553347/139570763-93ee4248-b01e-4a52-93bd-385def148396.png" width=35% height=35%>
 
