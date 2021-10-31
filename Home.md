@@ -16,3 +16,8 @@ Username: trade@abc.com <br/>
 Password: abc <br/>
 _**Status: [Pass]** Successfully logged in._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139569283-6956eaf2-82c4-4e1e-b250-58cb2a35e266.png" width=35% height=35%>
+
+## 2. Landing page after signing in. 
+_**Status: [Conditional]** It appears the page may require some UI touches as it does not say what the page is about._ <br/>
+<img src="https://user-images.githubusercontent.com/7553347/139569490-99500f1f-508e-4b56-87af-8335adc04847.png" width=35% height=35%>
+
