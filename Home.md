@@ -42,6 +42,7 @@ _**Status: [Pass]** Inventory addition is working as expected._ <br/>
 ## 8. Check if new inventory items are actually added.
 _**Status: [Pass]** Inventory entries are showing up when viewing all inventories and details of each entry are shown as well._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139570101-11ed002a-9505-4489-99a5-4d3cfef6c37f.png" width=35% height=35%>
+<img src="https://user-images.githubusercontent.com/7553347/139629037-243d17d2-f6ad-4428-9052-8df440797b94.png" width=35% height=35%>
 
 ## 9. Create new job.
 _**Status: [Fail]** It looks like it is not doing anything after clicking the Create button. Also, I do not think we need to put neither the Tradesperson Id nor the Customer Id. However, it is best to have a customer name/email lookup instead at this point._ <br/>
