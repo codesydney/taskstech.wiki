@@ -45,7 +45,7 @@ _**Status: [Pass]** Inventory entries are showing up when viewing all inventorie
 <img src="https://user-images.githubusercontent.com/7553347/139629037-243d17d2-f6ad-4428-9052-8df440797b94.png" width=35% height=35%>
 
 ## 9. Create new job.
-_**Status: [Pass]** Job creation is working now. I can see customer names in the dropdown list. Perhaps instead of Tradesperson ID, just replace the field with 'Assignee' showing the currently assigned tradesperson name. A message to say job is created successfully will be good then redirect automatically to view all jobs._ <br/>
+_**Status: [Conditional]** Job creation is working now. I can see customer names in the dropdown list. Perhaps instead of Tradesperson ID, just replace the field with 'Assignee' showing the currently assigned tradesperson name. A message to say job is created successfully will be good then redirect automatically to view all jobs._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/140187690-c32feb31-7820-4d30-8d0a-c63c71d3dd0c.png" width=35% height=35%>
 
 ## 10. View all jobs
