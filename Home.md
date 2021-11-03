@@ -1,4 +1,4 @@
-# Project Status as of 31 October 2021
+# Project Status as of 4 November 2021
 | Epic | Backend | Frontend | UX | UI | Beta Release Readiness |
 |:--|:--|:--|:--|:--|:--|
 | Epic 1 Tradesperson Sign up/Sign in | 100% | 100% | 100% | 100% | 100% | 
@@ -45,8 +45,8 @@ _**Status: [Pass]** Inventory entries are showing up when viewing all inventorie
 <img src="https://user-images.githubusercontent.com/7553347/139629037-243d17d2-f6ad-4428-9052-8df440797b94.png" width=35% height=35%>
 
 ## 9. Create new job.
-_**Status: [Fail]** It looks like it is not doing anything after clicking the Create button. Also, I do not think we need to put neither the Tradesperson Id nor the Customer Id. However, it is best to have a customer name/email lookup instead at this point._ <br/>
-<img src="https://user-images.githubusercontent.com/7553347/139570559-873c8f8c-9679-43ae-acea-4f98dbfa4b38.png" width=35% height=35%>
+_**Status: [Pass]** Job creation is working now. I can see customer name as dropdown. Perhaps instead of Tradesperson ID, just replace it with Assignee showing the currently assigned tradesperson name. _ <br/>
+<img src="https://user-images.githubusercontent.com/7553347/140187690-c32feb31-7820-4d30-8d0a-c63c71d3dd0c.png" width=35% height=35%>
 
 ## 10. View all jobs
 _**Status: [Pass]** It appears viewing all jobs is working as expected including the associated work diaries. The filters showing COMPLETED and ACTIVE JOBS are working as well._ <br/>
