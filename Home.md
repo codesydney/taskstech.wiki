@@ -1,9 +1,22 @@
-# Project Status as of 4 November 2021
+# Project Status as of 6 November 2021
 | Epic | Backend | Frontend | UX | UI | Beta Release Readiness |
 |:--|:--|:--|:--|:--|:--|
 | Epic 1 Tradesperson Sign up/Sign in | 100% | 100% | 100% | 100% | 100% | 
 | Epic 2 Job Management | 100% | 100% | 100% | 100% | 100% |   
 | Epic 3 Inventory Management | 100% | 100% | 100% | 100% | 100% |   
+
+# Summary of Beta Version Success Criteria
+
+* [FAIL] Beta Version Success Criteria 1 New tradie sign up
+* [PASS] Beta Version Success Criteria 2 Tradie sign in
+* [CONDITIONAL] Beta Version Success Criteria 3 Landing page after sign in
+* [CONDITIONAL] Beta Version Success Criteria 4 Accessing the menu after signing in
+* [FAIL] Beta Version Success Criteria 5 Create new customer
+* [PASS] Beta Version Success Criteria 6 View all customers
+* [PASS] Beta Version Success Criteria 7 Create new inventory
+* [PASS] Beta Version Success Criteria 8 View all inventories
+* [CONDITIONAL] Beta Version Success Criteria 9 Create new job
+* [PASS] Beta Version Success Criteria 10 View all jobs
 
 # End-to-end Process Flow
 
@@ -31,7 +44,7 @@ _**Status: [Fail]** Creation of new customer is not showing up on the page._ <br
 <img src="https://user-images.githubusercontent.com/7553347/139569691-6d645cd9-3928-4b1f-b931-083aa8175e60.png" width=35% height=35%>
 
 ## 6. Viewing all customers. 
-_**Status: [Fail]** Viewing of all customers is not showing up on the page._ <br/>
+_**Status: [Pass]** Viewing of all customers is not showing up on the page._ <br/>
 <img src="https://user-images.githubusercontent.com/7553347/139569795-45256746-c80f-4152-bc60-e16eaff28a14.png" width=35% height=35%>
 
 ## 7. I will start purchasing the materials for the job hence the creation of new inventory entries. 
