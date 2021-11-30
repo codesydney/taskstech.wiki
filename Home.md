@@ -1,4 +1,4 @@
-# Project Status as of 24 November 2021
+# Project Status as of 1 December 2021
 | Epic | Backend | Frontend | UX | UI | Beta Release Readiness |
 |:--|:--|:--|:--|:--|:--|
 | Epic 1 Tradesperson Sign up/Sign in | 100% | 100% | 100% | 100% | 100% | 
