@@ -11,7 +11,7 @@
 * [PASS] Beta Version Success Criteria 2 Tradie sign in
 * [CONDITIONAL] Beta Version Success Criteria 3 Landing page after sign in
 * [CONDITIONAL] Beta Version Success Criteria 4 Accessing the menu after signing in
-* [FAIL] Beta Version Success Criteria 5 Create new customer
+* [PASS] Beta Version Success Criteria 5 Create new customer
 * [PASS] Beta Version Success Criteria 6 View all customers
 * [PASS] Beta Version Success Criteria 7 Create new inventory
 * [PASS] Beta Version Success Criteria 8 View all inventories
